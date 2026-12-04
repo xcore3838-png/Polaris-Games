@@ -1,0 +1,220 @@
+{
+  "POLARIS WORLDS": [
+    {
+      "title": "RIVALS ZERO",
+      "desc": "Flagship • 1v1 / 2v2 Ranked Movement Shooter",
+      "img_url": "",
+      "players": "Alpha • 1v1 / 2v2",
+      "scene": "res://Games/RivalsZero.tscn",
+      "pck": ""
+    },
+    {
+      "title": "SKYFORGE ARENA",
+      "desc": "Flagship • Vertical Aerial Combat",
+      "img_url": "",
+      "players": "In Dev",
+      "scene": "res://Games/Skyforge.tscn",
+      "pck": ""
+    },
+    {
+      "title": "WORLD SLOT 3",
+      "desc": "Upcoming Flagship Experience",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "WORLD SLOT 4",
+      "desc": "Upcoming Flagship Experience",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "WORLD SLOT 5",
+      "desc": "Upcoming Flagship Experience",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    }
+  ],
+  "MINIGAMES": [
+    {
+      "title": "BLITZ.IO",
+      "desc": "P2P Verified • Fast FFA Chaos",
+      "img_url": "",
+      "players": "P2P • FFA",
+      "scene": "res://Games/BlitzIO.tscn",
+      "pck": ""
+    },
+    {
+      "title": "DODGEBALL.IO",
+      "desc": "P2P + Custom UGC Maps",
+      "img_url": "",
+      "players": "P2P + UGC",
+      "scene": "res://Games/DodgeballIO.tscn",
+      "pck": ""
+    },
+    {
+      "title": "PARKOUR RUSH",
+      "desc": "UGC Speedrun Lobby",
+      "img_url": "",
+      "players": "UGC",
+      "scene": "res://Games/ParkourRush.tscn",
+      "pck": ""
+    },
+    {
+      "title": "MINIGAME SLOT 4",
+      "desc": "Upcoming P2P + UGC Minigame",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "MINIGAME SLOT 5",
+      "desc": "Upcoming P2P + UGC Minigame",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "MINIGAME SLOT 6",
+      "desc": "Upcoming P2P + UGC Minigame",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    }
+  ],
+  "BOARD GAMES": [
+    {
+      "title": "GRAND CHESS",
+      "desc": "SHA-256 P2P Consensus",
+      "img_url": "",
+      "players": "2P • Verified P2P",
+      "scene": "res://Games/GrandChess.tscn",
+      "pck": ""
+    },
+    {
+      "title": "LUDO ROYALE",
+      "desc": "4-Player Cross-Verified P2P",
+      "img_url": "",
+      "players": "2–4P • P2P",
+      "scene": "res://Games/LudoRoyale.tscn",
+      "pck": ""
+    },
+    {
+      "title": "HEX SETTLERS",
+      "desc": "Strategy Resource Board • P2P",
+      "img_url": "",
+      "players": "2–4P • P2P",
+      "scene": "res://Games/HexSettlers.tscn",
+      "pck": ""
+    },
+    {
+      "title": "BOARD SLOT 4",
+      "desc": "Upcoming P2P Verified Table",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "BOARD SLOT 5",
+      "desc": "Upcoming P2P Verified Table",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    }
+  ],
+  "OFFLINE": [
+    {
+      "title": "AIM & MOVEMENT LAB",
+      "desc": "Local Slide-Jump & Aim Range",
+      "img_url": "",
+      "players": "Local",
+      "scene": "res://Games/AimLab.tscn",
+      "pck": ""
+    },
+    {
+      "title": "MAP & UGC BUILDER",
+      "desc": "Create & Export Custom Arenas",
+      "img_url": "",
+      "players": "Local Tool",
+      "scene": "res://Games/MapBuilder.tscn",
+      "pck": ""
+    },
+    {
+      "title": "OFFLINE SLOT 3",
+      "desc": "Upcoming Local Mode",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "OFFLINE SLOT 4",
+      "desc": "Upcoming Local Mode",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "OFFLINE SLOT 5",
+      "desc": "Upcoming Local Mode",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    }
+  ],
+  "POLARIS VAULT": [
+    {
+      "title": "VOID RUNNER",
+      "desc": "Curated Indie • 90% Dev Share",
+      "img_url": "",
+      "players": "Standalone Indie",
+      "scene": "res://Games/VoidRunner.tscn",
+      "pck": ""
+    },
+    {
+      "title": "NEON DRIFTER",
+      "desc": "Curated Indie • Zero Corporate Bloat",
+      "img_url": "",
+      "players": "Standalone Indie",
+      "scene": "res://Games/NeonDrifter.tscn",
+      "pck": ""
+    },
+    {
+      "title": "VAULT SLOT 3",
+      "desc": "Upcoming Curated Indie",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "VAULT SLOT 4",
+      "desc": "Upcoming Curated Indie",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    },
+    {
+      "title": "VAULT SLOT 5",
+      "desc": "Upcoming Curated Indie",
+      "img_url": "",
+      "players": "Soon",
+      "scene": "",
+      "pck": ""
+    }
+  ]
+}
