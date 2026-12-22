@@ -98,7 +98,7 @@
       "img_url": "",
       "players": "2P • Verified P2P",
       "scene": "res://Games/Chess.tscn",
-      "pck": "https://cdn.jsdelivr.net/gh/xcore3838-png/Polaris-Games@main/pcks/chess.pck"
+      "pck": "https://raw.githubusercontent.com/gh/xcore3838-png/Polaris-Games/main/pcks/chess.pck"
     },
     {
       "title": "LUDO ROYALE",
