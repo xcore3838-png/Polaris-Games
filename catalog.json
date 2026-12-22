@@ -97,7 +97,7 @@
       "desc": "SHA-256 P2P Consensus",
       "img_url": "",
       "players": "2P • Verified P2P",
-      "scene": "res://Games/GrandChess.tscn",
+      "scene": "res://Games/Chess.tscn",
       "pck": ""
     },
     {
